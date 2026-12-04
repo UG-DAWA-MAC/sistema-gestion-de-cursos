@@ -1,8 +1,11 @@
 ﻿<app-header></app-header>
 
 <main class="container py-4 flex-grow-1">
-  <div class="row g-4">
-    <div class="col-12">
+  <div class="row g-4 align-items-start">
+    <div class="col-12 col-lg-4">
+      <app-formulario-curso (cursoAgregado)="agregarCurso($event)"></app-formulario-curso>
+    </div>
+    <div class="col-12 col-lg-8">
       <app-lista-cursos [cursos]="cursos"></app-lista-cursos>
     </div>
   </div>
