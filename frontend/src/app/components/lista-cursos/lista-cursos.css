@@ -1,0 +1,54 @@
+﻿.section-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #013972;
+}
+
+.section-subtitle {
+  font-size: 0.85rem;
+  color: #1a8db3;
+}
+
+.total-badge {
+  background-color: rgba(31, 185, 222, 0.12);
+  color: #005ca2;
+  font-weight: 600;
+}
+
+.table thead th {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #005ca2;
+  border-bottom-color: #dbeaf1;
+}
+
+.table td {
+  font-size: 0.92rem;
+  border-bottom-color: #edf3f7;
+}
+
+.estado-activo {
+  background-color: rgba(26, 141, 179, 0.14);
+  color: #005ca2;
+}
+
+.estado-inactivo {
+  background-color: rgba(1, 57, 114, 0.08);
+  color: #013972;
+}
+
+.btn-outline-primary {
+  border-color: #1a8db3;
+  color: #005ca2;
+}
+
+.btn-outline-primary:hover {
+  background-color: #005ca2;
+  border-color: #005ca2;
+  color: #ffffff;
+}
+
+.btn-estado {
+  min-width: 96px;
+}

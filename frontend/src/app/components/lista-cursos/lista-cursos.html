@@ -1,0 +1,48 @@
+﻿<section class="card border-0 shadow-sm">
+  <div class="card-body p-4">
+    <div class="d-flex align-items-center justify-content-between mb-3 gap-2 flex-wrap">
+      <div>
+        <h2 class="section-title mb-1">Lista de cursos</h2>
+        <p class="section-subtitle mb-0">Cursos registrados en el sistema</p>
+      </div>
+      <span class="badge total-badge">{{ cursos.length }} cursos</span>
+    </div>
+
+    <div *ngIf="cursos.length > 0; else sinCursos" class="table-responsive">
+      <table class="table align-middle mb-0">
+        <thead>
+          <tr>
+            <th scope="col">ID</th>
+            <th scope="col">Nombre del curso</th>
+            <th scope="col">Docente</th>
+            <th scope="col">Estado</th>
+            <th scope="col" class="text-end">Accion</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let curso of cursos">
+            <td class="fw-semibold text-muted">{{ curso.id }}</td>
+            <td>{{ curso.nombre }}</td>
+            <td>{{ curso.docente }}</td>
+            <td>
+              <span class="badge" [ngClass]="curso.activo ? 'estado-activo' : 'estado-inactivo'">
+                {{ curso.activo ? 'Activo' : 'Inactivo' }}
+              </span>
+            </td>
+            <td class="text-end">
+              <button type="button" class="btn btn-sm btn-outline-primary btn-estado" (click)="cambiarEstado(curso)">
+                {{ curso.activo ? 'Desactivar' : 'Activar' }}
+              </button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <ng-template #sinCursos>
+      <div class="alert alert-light border mb-0" role="alert">
+        No hay cursos registrados.
+      </div>
+    </ng-template>
+  </div>
+</section>
