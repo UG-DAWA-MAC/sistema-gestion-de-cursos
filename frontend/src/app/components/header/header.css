@@ -1,0 +1,43 @@
+﻿.site-header {
+  background-color: #013972;
+  color: #ffffff;
+  border-bottom: 2px solid #1fb9de;
+}
+
+.brand-mark {
+  width: 40px;
+  height: 40px;
+  border: 1px solid rgba(31, 185, 222, 0.55);
+  border-radius: 10px;
+  color: #1fb9de;
+  background-color: rgba(0, 92, 162, 0.2);
+  font-size: 1.2rem;
+}
+
+.eyebrow {
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #1fb9de;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #ffffff;
+}
+
+@media (max-width: 576px) {
+  .brand-mark {
+    width: 36px;
+    height: 36px;
+    font-size: 1.05rem;
+  }
+
+  .title {
+    font-size: 1.1rem;
+  }
+}
