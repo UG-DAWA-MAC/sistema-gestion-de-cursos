@@ -1,0 +1,144 @@
+{
+  "info": {
+    "_postman_id": "d430fc07-9cd2-4d64-8831-57c5078f77cd",
+    "name": "Sistema Gestion de Cursos API",
+    "description": "Coleccion para los endpoints del sistema de gestion de cursos.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52192273",
+    "_collection_link": "https://go.postman.co/collection/52192273-d430fc07-9cd2-4d64-8831-57c5078f77cd?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Obtener todos los cursos",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/cursos",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "cursos"
+          ]
+        },
+        "description": "Devuelve la lista completa de cursos en memoria."
+      },
+      "response": []
+    },
+    {
+      "name": "Obtener curso por id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/cursos/1",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "cursos",
+            "1"
+          ]
+        },
+        "description": "Devuelve un curso especifico por su ID."
+      },
+      "response": []
+    },
+    {
+      "name": "Crear curso",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nombre\": \"Marco Legal de la Profesion\",\n  \"docente\": \"Ing. Ortiz Zambrano Mirella\",\n  \"activo\": true\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/cursos",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "cursos"
+          ]
+        },
+        "description": "Registra un nuevo curso. El ID se asigna automaticamente."
+      },
+      "response": []
+    },
+    {
+      "name": "Actualizar curso",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nombre\": \"Desarrollo de Aplicaciones Web Avanzado (Actualizado)\",\n  \"docente\": \"Ing. Barba Salazar Joel\",\n  \"activo\": false\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/cursos/1",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "cursos",
+            "1"
+          ]
+        },
+        "description": "Actualiza los datos de un curso existente por su ID."
+      },
+      "response": []
+    },
+    {
+      "name": "Eliminar curso",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/cursos/1",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "cursos",
+            "1"
+          ]
+        },
+        "description": "Elimina un curso existente por su ID."
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:5000"
+    }
+  ]
+}
